@@ -1,0 +1,63 @@
+{
+  "features_kmeans": [
+    "age",
+    "bmi",
+    "children",
+    "charges",
+    "sex",
+    "smoker",
+    "region"
+  ],
+  "features_svm": [
+    "age",
+    "bmi",
+    "children",
+    "sex",
+    "smoker",
+    "region"
+  ],
+  "kmeans": {
+    "n_clusters": 2,
+    "silhouette": 0.23794396767220313,
+    "mapa_riesgo": {
+      "0": "Alto",
+      "1": "Medio"
+    }
+  },
+  "svm": {
+    "mejores_parametros": {
+      "svm__C": 10,
+      "svm__degree": 2,
+      "svm__gamma": "scale",
+      "svm__kernel": "poly"
+    },
+    "accuracy_test": 0.8925373134328358,
+    "cortes_cargos": [
+      6360.9936,
+      12815.444949999997
+    ],
+    "matriz_confusion": [
+      [
+        116,
+        5,
+        0
+      ],
+      [
+        5,
+        94,
+        3
+      ],
+      [
+        12,
+        11,
+        89
+      ]
+    ],
+    "orden_clases": [
+      "Bajo",
+      "Medio",
+      "Alto"
+    ]
+  },
+  "version_sklearn": "1.6.1"
+}
